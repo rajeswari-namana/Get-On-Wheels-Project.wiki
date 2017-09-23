@@ -141,6 +141,10 @@ Partial implementation of Login, Registration and home pages is completed in thi
 ![](https://raw.githubusercontent.com/rajeswari-namana/Get-On-Wheels-Project/master/Documentation/Images/17.JPG)
 ![](https://raw.githubusercontent.com/rajeswari-namana/Get-On-Wheels-Project/master/Documentation/Images/18.JPG)
 
+This is home page design which we will implement:
+
+![](https://raw.githubusercontent.com/rajeswari-namana/Get-On-Wheels-Project/master/Documentation/Images/19.JPG)
+
 ### 4.6 Project Management
 ### 4.6.1 Implementation status report:
  COMPLETED
