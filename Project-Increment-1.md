@@ -1,36 +1,37 @@
  
-## CS 5551 Advanced Software Engineering
+## CS5551 Advanced Software Engineering
 ##  Project First Increment Report
 ##  App Name: Get On Wheels
 ### Team#: 4 (Elite4)
+### Team Name: Elite4
 
 ### Team Members:
-1. Namana Rajeswari Devi
-1. Gogadi Sravanthi
-1. Bhargavi Nadendla 
-1. Khushbu Shashikant Kolhe
+1. Namana Rajeswari Devi - 29
+1. Gogadi Sravanthi - 15
+1. Bhargavi Nadendla - 27
+1. Khushbu Shashikant Kolhe - 20
 
 # Project Increment 1
 ## 1.	Introduction
-Get On Wheels is an application, which helps the user to find nearby restaurants, movie theaters and shopping malls, and helps in instantaneous planning, by providing the user with weather info for the day, a list of movies currently playing, dishes available in restaurants etc. This app is perfect for enjoying a day out. Also helps travelers as rating for locations will also be provided and flexible to use while driving as it reduces the typing time.
+Get On Wheels is an application, which helps the user to find nearby restaurants, movie theatres and shopping malls, and helps in instantaneous planning, by providing the user with weather info for the day, a list of movies currently playing, food items available in restaurants etc. Also helps travelers as rating for searched locations will be provided and is flexible to use while driving as it reduces the typing time.
 
 ##   2. Project Goals and objectives
 ### 2.1 Overall Goals And Objectives:
-Its is an app related to:
-1)Movies - where you can view the nearby movie theatres based on your location, see the movies list, their trailers, reviews, ratings, and book tickets through the link provided.
-2) Meals -  User will come to know the nearby restaurants , their ratings, their menu and cost in their area. The user will get a list of restaurant or can search a one of his choice. He will also be shown directions to that restaurant.
-3)Shopping - Here the user will be allowed to see the nearby shopping malls to his location or he can enter a new location. When clicked on a specific mall on the map, all the detailed information like its website, address, phone, rating, hours, photos will be displayed.
+It is an app related to:
+1. Movies - where user can view the nearby movie theatres based on his/her location, see the movies list, their trailers, reviews, ratings, and book tickets through the link provided.
+1. Meals -  User will come to know the nearby restaurants , their ratings, their menu and cost in their area. The user will get a list of restaurants or can search a one of his choice. He will also be shown directions to that restaurant.
+1. Shopping - Here user will be allowed to see the nearby shopping malls to his/her location or can enter a new location. When clicked on a specific mall on the map, all the details like its website, address, phone, rating, hours, photos will be displayed.
 
 ### 2.2 Significance and Specific Features :
-It is a single multi purpose app to save some memory and to avoid excess user typing time especially while driving.
+It is a single multi purpose app to avoid excess user typing time especially while driving.
 This app is useful in the following cases:
 When the user is driving and doesn’t want to keep typing and searching for different places (even weather info for the day without typing the location will be displayed on the start screen).
 It’s a perfect app for enjoying a whole day out (helpful for instantaneous planning).
 Useful when travelling to new places.
-Avoids waiting time for food pickups and airport delays
+Avoids waiting time while food pickups and airport delays
 ## 3. Project Plan
 ###  3.1 Schedule for the four different increments
-The project is completed in four increments, the schedules are shown in below screenshot: 
+Project is completed in four increments, the schedules are shown in the below screenshot: 
 
 ### 3.2 Members:
 1. Namana Rajeswari Devi
@@ -42,11 +43,13 @@ The project is completed in four increments, the schedules are shown in below sc
 The project implementation is a team effort with every member getting involved in discussing different app functionalities and APIs to implement,  and the responsibilities of team members are:
 1) Rajeswari - Team lead responsible for coordinating with team members, designing logo, designing UI of application using wireframes, architecture diagram and documentation.
 2) Sravanthi - responsible for designing use case diagram, implementing Oauth logins, Home Page and trying different test cases.
-3) Bhargavi - responsible for designing sequence diagram, implementing, deploying Login, Register Pages and designing the layout of application.
+3) Bhargavi - responsible for designing sequence diagram, implementing, deploying Login, Register Pages and designing the layout of pages implemented.
 4) Khushbu - responsible for designing class diagram, implementing agile methodology buy assigning issues, creating storyboard, burndown charts, closing issues by using zenhub tool.
-The below are the issues that are created under first increment.
+
+Below are the issues that are created under first increment.
+
 ### 3.3.1 Issues Screenshot:
-The tasks are assigned to different team members.
+Tasks are assigned to different team members.
 Once, the tasks are completed, they are closed.
  
 
@@ -74,7 +77,7 @@ Once, the tasks are completed, they are closed.
  
  
 ## 4. First Increment Report
-In the first increment we have designed the whole layout of the app using creately tool which consists designs of Login, Register, Weather Info, Home, Movies, Meals and Shopping  pages. Designed a logo for the app, decided on the architecture and APIs to be used, designed class diagram, sequence diagram, use case diagram. We implemented Login, Register, Home pages and included Facebook and Gmail Oauth logins. 
+In the first increment we have designed the whole layout of the app, consisting UI designs of Login, Register, Weather Info, Home, Movies, Meals and Shopping  pages. Designed a logo for the app, decided on the architecture and APIs to be used, designed class diagram, sequence diagram, use case diagram. We implemented Login, Register, Home pages and included Facebook and Gmail OAuth logins. 
 ###  4.1 Existing Services/REST API
 Our app will make use of the following APIs: 
 1. Google Maps API				- for displaying maps
@@ -92,25 +95,21 @@ Our app will make use of the following APIs:
 ### 4.2.2 Mockup Using Creately tool:
 
 ### Screen 1 (Login & Registration Pages) 
- The user will be able to login or sign up using either his/her user, facebook or google account.
-
-
+ The user will be able to login or sign up using either his/her username, facebook or google account.
 
 ### Screen 2, 3 (Weather Info & Home Pages) 
 After user logins, the person will be greeted with the name which was entered for login, then  below that - the weather information for the day will be displayed based on the location of the user and a question will be asked - “Have a plan for the day?” - Displaying two options 1)”NOP”  and 2)”YEP, let’s get started”. If 1st option is chosen the app replies “okay, have a great time, see you later!” and the app gets closed. For 2nd option, we get navigated to screen 3. List of three options will be displayed: 1)Movie 2)Meals 3)Shopping. Based on the selection the screen will be navigated to the corresponding fourth screen.
 	
-
-
 ### Screen 4, 5, 6 (for Movies) 
 In screen 4 based on user location, when the user clicks on “Get Movie Theatres” button, movie theatres will be populated on the existing map. Instead if user clicks on “Get Currently Playing Movies”, a list of currently  playing movies will be displayed in screen 5. On selecting a movie, its trailer, rating and link to book tickets will be displayed on the 6th screen and there is also a button to go back to the directions of theatre.
 
 
 
-Screen 4, 5, 6 (for Meals) 
+### Screen 4, 5, 6 (for Meals) 
 On selection of restaurants user will be directed to the  page containing list of restaurants in that area. For each restaurant its cost variation will also be given. A search is also provided on the same page if user wish to search his favourite restaurant. On clicking on any of the restaurant, user will be navigated to page 5 which contains map  and below that have options to select “Menu”, “Cuisines”, “View Ratings”. The map will show the directions from his current location to the restaurant. On clicking on “Menu” or “ Cuisines” he will be directed to page 6 displaying the respective information.
 
 
-Screen 4,5 (for Shopping) 
+### Screen 4,5 (for Shopping) 
  On selection of third option Shopping, the user will be have a button “Get Shopping Malls”, by clicking it all the shopping places near to the customer will be displayed on the map. If shopping area is selected, its details like address, phone, hours, website, rating will be displayed on the next screen. And a button to go back to directions will be present.
 
 
@@ -147,7 +146,7 @@ Partial implementation of Login, Registration and home pages is completed in thi
 ### 4.6.2 Work completed:
 
 ### Description: 
-Revised project proposal and project plan. Designed app logo, UI of application, architecture diagram, class diagram, sequence diagram, use case diagram, implemented Login, Register and Home Pages and implemented OAuth logins of facebook and twitter, deployed the app in Android device, tested the app. For accomplishing these tasks followed agile methodology using Zenhub tool.
+Revised project proposal and project plan. Designed app logo, UI of application, architecture diagram, class diagram, sequence diagram, use case diagram, implemented Login, Register and Home Pages and implemented OAuth logins of facebook and google+, deployed the app in Android device, tested the app. For accomplishing these tasks followed agile methodology using Zenhub tool.
 ### Responsibility: 
 All the work assigned to individual team member as mentioned in the section “3.3 Task Responsibility” has been successfully completed.
 
