@@ -119,7 +119,7 @@ On selection of restaurants user will be directed to the  page containing list o
 ![](https://raw.githubusercontent.com/rajeswari-namana/Get-On-Wheels-Project/master/Documentation/Images/12.PNG)
 
 ### 4.2.4 Sequence diagram:
-![](https://raw.githubusercontent.com/rajeswari-namana/Get-On-Wheels-Project/master/Documentation/Images/13-1.png)
+![](https://raw.githubusercontent.com/rajeswari-namana/Get-On-Wheels-Project/master/Documentation/Images/13-2.jpeg)
 
 ### 4.2.5 Class diagram:
 The user is associated with home, restaurant, movie and shopping class. The user can register and login or can login using Facebook, twitter.  Google maps are widely used in the app  and are associated with restaurant , shopping and movie class. They will tell the current location and address of a particular location. Weather Info class will display weather conditions at a users current locations. Recommendations class will recommend user  of any events in that area.
