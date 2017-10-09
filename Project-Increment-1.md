@@ -32,7 +32,7 @@ Avoids waiting time while food pickups and airport delays
 ## 3. Project Plan
 ###  3.1 Schedule for the four different increments
 Project is completed in four increments, the schedules are shown in the below screenshot: 
-![](https://raw.githubusercontent.com/rajeswari-namana/Get-On-Wheels-Project/master/Documentation/Images/1.png)
+![](https://raw.githubusercontent.com/rajeswari-namana/Get-On-Wheels-Project/master/increment1/Documentation/Images/1.png)
 
 ### 3.2 Members:
 1. Namana Rajeswari Devi
@@ -52,13 +52,13 @@ Below are the issues that are created under first increment.
 ### 3.3.1 Issues Screenshot:
 Tasks are assigned to different team members.
 Once, the tasks are completed, they are closed.
- ![](https://raw.githubusercontent.com/rajeswari-namana/Get-On-Wheels-Project/master/Documentation/Images/2.png)
-![](https://raw.githubusercontent.com/rajeswari-namana/Get-On-Wheels-Project/master/Documentation/Images/3.png)
+ ![](https://raw.githubusercontent.com/rajeswari-namana/Get-On-Wheels-Project/master/increment1/Documentation/Images/2.png)
+![](https://raw.githubusercontent.com/rajeswari-namana/Get-On-Wheels-Project/master/increment1/Documentation/Images/3.png)
 
  
 ### 3.3.2 Storyboard Screenshot:
 
- ![](https://raw.githubusercontent.com/rajeswari-namana/Get-On-Wheels-Project/master/Documentation/Images/4.png)
+ ![](https://raw.githubusercontent.com/rajeswari-namana/Get-On-Wheels-Project/master/increment1/Documentation/Images/4.png)
  
  
  
@@ -71,7 +71,7 @@ Once, the tasks are completed, they are closed.
 ### 3.3.3 Burn down Chart:
  
 
- ![](https://raw.githubusercontent.com/rajeswari-namana/Get-On-Wheels-Project/master/Documentation/Images/5.png)
+ ![](https://raw.githubusercontent.com/rajeswari-namana/Get-On-Wheels-Project/master/increment1/Documentation/Images/5.png)
  
  
 ## 4. First Increment Report
@@ -87,44 +87,44 @@ Our app will make use of the following APIs:
 1. Opentable API				- for restaurants and food information
 ### 4.2 Detail Design of Features
 ### 4.2.1 Logo Design:
-![](https://raw.githubusercontent.com/rajeswari-namana/Get-On-Wheels-Project/master/Documentation/Images/6.PNG)
+![](https://raw.githubusercontent.com/rajeswari-namana/Get-On-Wheels-Project/master/increment1/Documentation/Images/6.PNG)
 
 ### 4.2.2 Mockup Using Creately tool:
 
 ### Screen 1 (Login & Registration Pages) 
  The user will be able to login or sign up using either his/her username, facebook or google account.
-![](https://raw.githubusercontent.com/rajeswari-namana/Get-On-Wheels-Project/master/Documentation/Images/7.PNG)
+![](https://raw.githubusercontent.com/rajeswari-namana/Get-On-Wheels-Project/master/increment1/Documentation/Images/7.PNG)
 
 
 ### Screen 2, 3 (Weather Info & Home Pages) 
 After user logins, the person will be greeted with the name which was entered for login, then  below that - the weather information for the day will be displayed based on the location of the user and a question will be asked - “Have a plan for the day?” - Displaying two options 1)”NOP”  and 2)”YEP, let’s get started”. If 1st option is chosen the app replies “okay, have a great time, see you later!” and the app gets closed. For 2nd option, we get navigated to screen 3. List of three options will be displayed: 1)Movie 2)Meals 3)Shopping. Based on the selection the screen will be navigated to the corresponding fourth screen.
-![](https://raw.githubusercontent.com/rajeswari-namana/Get-On-Wheels-Project/master/Documentation/Images/8.PNG)
+![](https://raw.githubusercontent.com/rajeswari-namana/Get-On-Wheels-Project/master/increment1/Documentation/Images/8.PNG)
 	
 ### Screen 4, 5, 6 (for Movies) 
 In screen 4 based on user location, when the user clicks on “Get Movie Theatres” button, movie theatres will be populated on the existing map. Instead if user clicks on “Get Currently Playing Movies”, a list of currently  playing movies will be displayed in screen 5. On selecting a movie, its trailer, rating and link to book tickets will be displayed on the 6th screen and there is also a button to go back to the directions of theatre.
 
-![](https://raw.githubusercontent.com/rajeswari-namana/Get-On-Wheels-Project/master/Documentation/Images/9.PNG)
+![](https://raw.githubusercontent.com/rajeswari-namana/Get-On-Wheels-Project/master/increment1/Documentation/Images/9.PNG)
 
 ### Screen 4, 5, 6 (for Meals) 
 On selection of restaurants user will be directed to the  page containing list of restaurants in that area. For each restaurant its cost variation will also be given. A search is also provided on the same page if user wish to search his favourite restaurant. On clicking on any of the restaurant, user will be navigated to page 5 which contains map  and below that have options to select “Menu”, “Cuisines”, “View Ratings”. The map will show the directions from his current location to the restaurant. On clicking on “Menu” or “ Cuisines” he will be directed to page 6 displaying the respective information.
-![](https://raw.githubusercontent.com/rajeswari-namana/Get-On-Wheels-Project/master/Documentation/Images/10.PNG)
+![](https://raw.githubusercontent.com/rajeswari-namana/Get-On-Wheels-Project/master/increment1/Documentation/Images/10.PNG)
 
 ### Screen 4,5 (for Shopping) 
  On selection of third option Shopping, the user will be have a button “Get Shopping Malls”, by clicking it all the shopping places near to the customer will be displayed on the map. If shopping area is selected, its details like address, phone, hours, website, rating will be displayed on the next screen. And a button to go back to directions will be present.
 
-![](https://raw.githubusercontent.com/rajeswari-namana/Get-On-Wheels-Project/master/Documentation/Images/11.PNG)
+![](https://raw.githubusercontent.com/rajeswari-namana/Get-On-Wheels-Project/master/increment1/Documentation/Images/11.PNG)
 
 
 ### 4.2.3 Architecture diagram:
-![](https://raw.githubusercontent.com/rajeswari-namana/Get-On-Wheels-Project/master/Documentation/Images/12.PNG)
+![](https://raw.githubusercontent.com/rajeswari-namana/Get-On-Wheels-Project/master/increment1/Documentation/Images/12.PNG)
 
 ### 4.2.4 Sequence diagram:
-![](https://raw.githubusercontent.com/rajeswari-namana/Get-On-Wheels-Project/master/Documentation/Images/13-2.jpeg)
+![](https://raw.githubusercontent.com/rajeswari-namana/Get-On-Wheels-Project/master/increment1/Documentation/Images/13-2.jpeg)
 
 ### 4.2.5 Class diagram:
 The user is associated with home, restaurant, movie and shopping class. The user can register and login or can login using Facebook, twitter.  Google maps are widely used in the app  and are associated with restaurant , shopping and movie class. They will tell the current location and address of a particular location. Weather Info class will display weather conditions at a users current locations. Recommendations class will recommend user  of any events in that area.
 
-![](https://raw.githubusercontent.com/rajeswari-namana/Get-On-Wheels-Project/master/Documentation/Images/13.png)
+![](https://raw.githubusercontent.com/rajeswari-namana/Get-On-Wheels-Project/master/increment1/Documentation/Images/13.png)
 
 ### 4.2.6 Usecase Diagram: 
 ![](https://raw.githubusercontent.com/rajeswari-namana/Get-On-Wheels-Project/master/Documentation/Images/14.JPG)
@@ -136,14 +136,14 @@ Performed UI testing, functional testing, integration testing for all the four s
 Partial implementation of Login, Registration and home pages is completed in this increment.
 
 ### 4.5 Deployment
-![](https://raw.githubusercontent.com/rajeswari-namana/Get-On-Wheels-Project/master/Documentation/Images/15.JPG)
-![](https://raw.githubusercontent.com/rajeswari-namana/Get-On-Wheels-Project/master/Documentation/Images/16.JPG)
-![](https://raw.githubusercontent.com/rajeswari-namana/Get-On-Wheels-Project/master/Documentation/Images/17.JPG)
-![](https://raw.githubusercontent.com/rajeswari-namana/Get-On-Wheels-Project/master/Documentation/Images/18.JPG)
+![](https://raw.githubusercontent.com/rajeswari-namana/Get-On-Wheels-Project/master/increment1/Documentation/Images/15.JPG)
+![](https://raw.githubusercontent.com/rajeswari-namana/Get-On-Wheels-Project/master/increment1/Documentation/Images/16.JPG)
+![](https://raw.githubusercontent.com/rajeswari-namana/Get-On-Wheels-Project/master/increment1/Documentation/Images/17.JPG)
+![](https://raw.githubusercontent.com/rajeswari-namana/Get-On-Wheels-Project/master/increment1/Documentation/Images/18.JPG)
 
 This is home page design which we will implement:
 
-![](https://raw.githubusercontent.com/rajeswari-namana/Get-On-Wheels-Project/master/Documentation/Images/19.JPG)
+![](https://raw.githubusercontent.com/rajeswari-namana/Get-On-Wheels-Project/master/increment1/Documentation/Images/19.JPG)
 
 ### 4.6 Project Management
 ### 4.6.1 Implementation status report:
