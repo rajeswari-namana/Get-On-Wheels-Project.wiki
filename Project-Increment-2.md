@@ -171,7 +171,7 @@ All the work for increment 2 has been completed by the team members.
 
 **2. Khushbu Kolhe(ClassID: 20)** -  Designing and Implementation of  restaurant part and implemented facebook login. Displayed the list of restaurants in radius of 10km from the current location. On click of every list item the restaurant details will be displayed. Implemented facebook login using cordova plugin. Involved in integration and documentation.
 
-**3. Bhargavi Nadendla(ClassID: 27)** - Designed and implemented Weather page, Weather forecast page. Implemented Google login and Firebase Email/Password login. Involved in integration and documentation.
+**3. Bhargavi Nadendla(ClassID: 27)** - Designed and implemented Weather page which gives the information of current weather for current location of the user, Weather forecast page which gives the hourly forecast of the weather for the next 12 hours. Implemented Google login and Firebase Email/Password login. Involved in integration and documentation.
 
 **4. Sravanthi Gogadi(ClassID: 15)** - Designed and implemented Shopping Module which displays the list of shopping malls along with the google maps with pointers. On clicking each item the user gets the details of the mall like address, mobile number and reviews. The reviews include author name, image and comment made by him. Involved in documentation and final integration.
 
