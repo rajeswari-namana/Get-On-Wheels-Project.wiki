@@ -64,8 +64,9 @@ Upon clicking a movie its details will be displayed.
 ![](https://github.com/rajeswari-namana/Get-On-Wheels-Project/blob/master/increment2/GetOnWheels/Documentation/HomePage.png)
 
 #### Facebook Web:
+Ionic serve doesn’t support cordova browser plugins . 
+Refer [Ionic serve doesn't support cordova plugins](https://github.com/ionic-team/ionic-cli/issues/354) . Therefore  either run  it on a hardware device or by executing the command $ ionic cordova run browser . 
 
-Updated Home page with Facebook Login using cordova plugin
 ![](https://github.com/rajeswari-namana/Get-On-Wheels-Project/blob/master/increment2/GetOnWheels/Documentation/Facebook_page1.png)
 
 #### Facebook Web: On clicking login
@@ -77,7 +78,7 @@ Updated Home page with Facebook Login using cordova plugin
 ![](https://github.com/rajeswari-namana/Get-On-Wheels-Project/blob/master/increment2/GetOnWheels/Documentation/FaceBook_LoggedOUT.png)
 
 #### Restaurants Near Me:
-On clicking restaurants tab users current location is detected and based on current location restaurants in that area displayed. The restaurants along with its name, type of cuisine and cost for two people is displayed.
+On clicking restaurants tab users current location is detected and based on current location restaurants in that area are displayed. The restaurants along with its name, type of cuisine and cost for two people is displayed.
 
 ![](https://github.com/rajeswari-namana/Get-On-Wheels-Project/blob/master/increment2/GetOnWheels/Documentation/RestaurantPage1.png)
 
