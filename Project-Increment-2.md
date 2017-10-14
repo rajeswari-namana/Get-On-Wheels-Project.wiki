@@ -123,13 +123,13 @@ The user can also view the reviews of the shopping mall with the reviewer name, 
 
 
 
-## Project Management:
+## 5. Project Management:
 
-### Burndown Chart:
+### 5.1 Burndown Chart:
 
 ![](https://raw.githubusercontent.com/rajeswari-namana/Get-On-Wheels-Project/master/increment2/GetOnWheels/Documentation/8.PNG)
 
-### Contribution:
+### 5.2 Contribution:
 
 1. Namana Rajeswari Devi - 25%
 1. Khushbu Shashikant Kolhe - 25%
@@ -138,12 +138,7 @@ The user can also view the reviews of the shopping mall with the reviewer name, 
 
 ![](https://raw.githubusercontent.com/rajeswari-namana/Get-On-Wheels-Project/master/increment2/GetOnWheels/Documentation/9.PNG)
 
-
-## 3. Authors and Implementation:
-We have included the screenshots of the pages implemented by each team member in increment 2. 
-
-### 2.1 Authors:
-The authors of GetOnWheels project are:
+### 5.3 Authors:
 
 **1. Rajeswari Devi Namana(ClassID: 29)** - Design of Login Page, Registration Page, implementation of Movies Page which is the introduction page to movies part, Movie Theatres Around Pages - diplays the location of nearby theatres on a map, their names and rating, Movies Around Page - displays currently playing movies and their details. Creation of Zenhub issues, integration and documentation.
 
@@ -154,5 +149,7 @@ The authors of GetOnWheels project are:
 **4. Sravanthi Gogadi(ClassID: 15)** - Designed and implemented Shopping Module which displays the list of shopping malls along with the google maps with pointers. On clicking each item the user gets the details of the mall like address, mobile number and reviews. The reviews include author name, image and comment made by him. Involved in documentation and final integration.
 
 
+### 5.3 Work Completed:
 
+All the work for increment 2 has been completed.
 	
