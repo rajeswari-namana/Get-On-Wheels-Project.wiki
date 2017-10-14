@@ -18,6 +18,7 @@ We used :
 * Google Places API for shopping malls
 
 
+
 ## 2.	Detail Design of features:
 
 Wireframe mockups for the complete application, class diagram, sequence diagram, use case diagram have been completed in the first increment.
@@ -151,5 +152,10 @@ All the work for increment 2 has been completed by the team members.
 **4. Sravanthi Gogadi(ClassID: 15)** - Designed and implemented Shopping Module which displays the list of shopping malls along with the google maps with pointers. On clicking each item the user gets the details of the mall like address, mobile number and reviews. The reviews include author name, image and comment made by him. Involved in documentation and final integration.
 
 ## 6. Bibliography:
-
+1. https://ionicframework.com/docs/
+1. https://www.themoviedb.org/documentation/api
+1. https://openweathermap.org/api
+1. https://developers.google.com/places/
+1. https://opentable.herokuapp.com/
+1. https://developers.facebook.com/docs/
 	
