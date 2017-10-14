@@ -12,11 +12,15 @@
 
 # Project Increment 2
 ## 1.	Existing Services/ REST API:
-We used TMDB API for movies, google places api,
+We used : 
+* Wunderground API for weather
+* TMDB API for movies
+* Google Places API for shopping malls
+
 
 ## 2.	Architecture Diagram:
 
-In increment 2  we have decided to implement Ionic 2 application using angular 2. The architecture diagram of ionic 2 is as follows: 
+In increment 2  we have decided to implement Ionic 2 application using angular 2 and hence implemented an ionic 2 app. The architecture diagram of ionic 2 is as follows: 
 ![](https://raw.githubusercontent.com/rajeswari-namana/Get-On-Wheels-Project/master/increment2/GetOnWheels/Documentation/11.jpg)
 
 ## 3. Authors and Implementation:
@@ -37,6 +41,7 @@ The authors of GetOnWheels project are:
 
 When GetOnWheels app is opened the user sees the following login page. Where existing user can login and new user can sign-up.
 #### Login Page:
+
 When GetOnWheels app is opened the user sees the following login page. Where existing user can login and new user can sign-up.
 ![](https://raw.githubusercontent.com/rajeswari-namana/Get-On-Wheels-Project/e381a0dffdf72ebeec568184ab425d31b6a8e094/increment2/GetOnWheels/Documentation/0.PNG)
 ![](https://raw.githubusercontent.com/rajeswari-namana/Get-On-Wheels-Project/e381a0dffdf72ebeec568184ab425d31b6a8e094/increment2/GetOnWheels/Documentation/1.PNG)
@@ -72,10 +77,13 @@ Upon clicking a movie its details will be displayed.
 #### Facebook Login Page:
 
  Updated Home page with Facebook Login using cordova plugin
+
 ![](https://github.com/rajeswari-namana/Get-On-Wheels-Project/blob/master/increment2/GetOnWheels/Documentation/HomePage.png)
 
 #### Facebook Web:
+
 Ionic serve doesn’t support cordova browser plugins . 
+
 Refer [Ionic serve doesn't support cordova plugins](https://github.com/ionic-team/ionic-cli/issues/354) . Therefore  either run  it on a hardware device or by executing the command $ ionic cordova run browser . 
 
 ![](https://github.com/rajeswari-namana/Get-On-Wheels-Project/blob/master/increment2/GetOnWheels/Documentation/Facebook_page1.png)
