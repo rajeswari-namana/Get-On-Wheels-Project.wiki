@@ -12,16 +12,22 @@
 
 # Project Increment 2
 ## 1.	Existing Services/ REST API:
-We used TMDB API for movies,
+We used TMDB API for movies, google places api,
 
 ## 2. Authors and Implementation:
 We have included the screenshots of the pages implemented by each team member in increment 2. 
 
 ### 2.1 Authors:
 The authors of GetOnWheels project are:
-Rajeswari Devi Namana - Design and implementation of Login Page, Registration Page, Movies Page, Movie Theatres Around Pages, Movies Around Page, Integration and Documentation.
 
-Khushbu Kolhe(ClassID: 20) -  Designing and Implementation of  restaurant part and implemented facebook login. Displayed the list of restaurants in radius of 10km from the current location. On click of every list item the restaurant details will be displayed. Implemented facebook login using cordova plugin. Involved in integration and documentation.
+**1. Rajeswari Devi Namana(ClassID: 29)** - Design and implementation of Login Page, Registration Page, Movies Page which is the introduction page to movies part, Movie Theatres Around Pages - diplays the location of nearby theatres on a map, their names and rating, Movies Around Page - displays currently playing movies and their details. Creation of Zenhub issues, integration and documentation.
+
+**2. Khushbu Kolhe(ClassID: 20)** -  Designing and Implementation of  restaurant part and implemented facebook login. Displayed the list of restaurants in radius of 10km from the current location. On click of every list item the restaurant details will be displayed. Implemented facebook login using cordova plugin. Involved in integration and documentation.
+
+**3. Bhargavi Nadendla(ClassID: 27)** - Designed and implemented Weather page, Weather forecast page. Implemented Google login and Firebase Email/Password login. Involved in integration and documentation.
+
+**4. Sravanthi Gogadi(ClassID: 15)** - Designed and implemented Shopping Module which displays the list of shopping malls along with the google maps with pointers. On clicking each item the user gets the details of the mall like address, mobile number and reviews. The reviews include author name, image and comment made by him. Involved in documentation and final integration.
+
 ### 2.2 Implementation:
 
 When GetOnWheels app is opened the user sees the following login page. Where existing user can login and new user can sign-up.
