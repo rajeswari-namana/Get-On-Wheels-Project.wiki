@@ -106,13 +106,28 @@ On clicking restaurants tab users current location is detected and based on curr
 #### Restaurant Information
 On clicking on any of the restaurants, user is navigated to next page where that restaurants information in detail is displayed.
 
-![](https://github.com/rajeswari-namana/Get-On-Wheels-Project/blob/master/increment2/GetOnWheels/Documentation/Restaurants%20page%202.png)
+![](https://github.com/rajeswari-namana/Get-On-Wheels-Project/blob/master/increment2/GetOnWheels/Documentation/Restaurants%20page%202.png)<br>
+### Shopping:
+On clicking the shopping icon in the bottom tab, a user is navigated to the page where all the nearby shopping malls are listed down by fetching the current location of the user. In the top pane, the locations of the malls and the current user location are marked in google-map with markers.
+
+The user can see the detailed information of each mall by clicking “view”.
+
+![](https://github.com/rajeswari-namana/Get-On-Wheels-Project/blob/master/increment2/GetOnWheels/Documentation/final1.JPG)<br>
+### Malls Info Page:
+
+On clicking view of a particular mall, the user is redirected to a page where the detailed information like image, address, mobile number and locality of the mall are shown. <br><br>
+![](https://github.com/rajeswari-namana/Get-On-Wheels-Project/blob/master/increment2/GetOnWheels/Documentation/final2.JPG)<br>
+### Get Detailed Reviews:
+
+The user can also view the reviews of the shopping mall with the reviewer name, rating given and the comment he made regarding the shopping mall.<br><br>
+![](https://github.com/rajeswari-namana/Get-On-Wheels-Project/blob/master/increment2/GetOnWheels/Documentation/final3.JPG)<br>
+
 ## Testing:
 
 We have performed the following tests: 
 1. Whether the user is able to successfully register his name and password. The registered details are stored in the firebase.
 2. The user should then login in with his correct details and must be redirected to the home page of the application.
-3. Gmail and Facebook Oauth logins must redirect the user successfully to the application’s home page.
+3. Gmail and Facebook Oauth logins must redirect the user successfully to the application’s home page.<br><br>
 ![](https://github.com/rajeswari-namana/Get-On-Wheels-Project/blob/master/increment2/GetOnWheels/Documentation/test.JPG)
 
 ## Project Management:
