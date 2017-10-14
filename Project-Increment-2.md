@@ -102,12 +102,14 @@ On clicking on any of the restaurants, user is navigated to next page where that
 
 ### Contribution:
 
-![](https://raw.githubusercontent.com/rajeswari-namana/Get-On-Wheels-Project/master/increment2/GetOnWheels/Documentation/9.PNG)
-
 1. Namana Rajeswari Devi - 25%
 1. Khushbu Shashikant Kolhe - 25%
 1. Gogadi Sravanthi - 25%
 1. Bhargavi Nadendla - 25%
+
+![](https://raw.githubusercontent.com/rajeswari-namana/Get-On-Wheels-Project/master/increment2/GetOnWheels/Documentation/9.PNG)
+
+
 
 
 
