@@ -108,8 +108,8 @@ On clicking on any of the restaurants, user is navigated to next page where that
 
 ![](https://github.com/rajeswari-namana/Get-On-Wheels-Project/blob/master/increment2/GetOnWheels/Documentation/Restaurants%20page%202.png)
 ## Testing:
-### Unit Testing
-We have performed unit testing on our application where we have tested 
+
+We have performed the following tests: 
 1. Whether the user is able to successfully register his name and password. The registered details are stored in the firebase.
 2. The user should then login in with his correct details and must be redirected to the home page of the application.
 3. Gmail and Facebook Oauth logins must redirect the user successfully to the application’s home page.
