@@ -20,6 +20,8 @@ We have included the screenshots of the pages implemented by each team member in
 ### 2.1 Authors:
 The authors of GetOnWheels project are:
 Rajeswari Devi Namana - Design and implementation of Login Page, Registration Page, Movies Page, Movie Theatres Around Pages, Movies Around Page, Integration and Documentation.
+
+Khushbu Kolhe(ClassID: 20) -  Designing and Implementation of  restaurant part and implemented facebook login. Displayed the list of restaurants in radius of 10km from the current location. On click of every list item the restaurant details will be displayed. Implemented facebook login using cordova plugin. Involved in integration and documentation.
 ### 2.2 Implementation:
 
 When GetOnWheels app is opened the user sees the following login page. Where existing user can login and new user can sign-up.
@@ -56,14 +58,44 @@ Upon clicking a movie its details will be displayed.
 
 ![](https://raw.githubusercontent.com/rajeswari-namana/Get-On-Wheels-Project/e381a0dffdf72ebeec568184ab425d31b6a8e094/increment2/GetOnWheels/Documentation/7.PNG)
 
+#### Facebook Login Page:
+
+ Updated Home page with Facebook Login using cordova plugin
+![](https://github.com/rajeswari-namana/Get-On-Wheels-Project/blob/master/increment2/GetOnWheels/Documentation/HomePage.png)
+
+#### Facebook Web:
+
+Updated Home page with Facebook Login using cordova plugin
+![](https://github.com/rajeswari-namana/Get-On-Wheels-Project/blob/master/increment2/GetOnWheels/Documentation/Facebook_page1.png)
+
+#### Facebook Web: On clicking login
+
+![](https://github.com/rajeswari-namana/Get-On-Wheels-Project/blob/master/increment2/GetOnWheels/Documentation/FaceBook_Page2.png)
+
+#### Facebook Web: After Login
+
+![](https://github.com/rajeswari-namana/Get-On-Wheels-Project/blob/master/increment2/GetOnWheels/Documentation/FaceBook_LoggedOUT.png)
+
+#### Restaurants Near Me:
+On clicking restaurants tab users current location is detected and based on current location restaurants in that area displayed. The restaurants along with its name, type of cuisine and cost for two people is displayed.
+
+![](https://github.com/rajeswari-namana/Get-On-Wheels-Project/blob/master/increment2/GetOnWheels/Documentation/RestaurantPage1.png)
+
+#### Restaurant Information
+On clicking on any of the restaurants, user is navigated to next page where that restaurants information in detail is displayed.
+
+![](https://github.com/rajeswari-namana/Get-On-Wheels-Project/blob/master/increment2/GetOnWheels/Documentation/Restaurants%20page%202.png)
+
+
 
 
 
 ### Contribution:
 
 1. Namana Rajeswari Devi - 25%
+1. Khushbu Shashikant Kolhe - 25%
 1. Gogadi Sravanthi - 25%
 1. Bhargavi Nadendla - 25%
-1. Khushbu Shashikant Kolhe - 25%
+
 
 	
