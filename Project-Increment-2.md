@@ -16,6 +16,7 @@ We used :
 * Wunderground API for weather
 * TMDB API for movies
 * Google Places API for shopping malls
+* Zomato API for restaurants
 
 
 
@@ -178,4 +179,5 @@ All the work for increment 2 has been completed by the team members.
 1. https://developers.google.com/places/
 1. https://opentable.herokuapp.com/
 1. https://developers.facebook.com/docs/
+1. https://developers.zomato.com/documentation
 	
