@@ -18,28 +18,27 @@ We used :
 * Google Places API for shopping malls
 
 
-## 2.	Architecture Diagram:
+## 2.	Detail Design of features:
+
+Wireframe mockups for the complete application, class diagram, sequence diagram, use case diagram have been completed in the first increment.
+
+### 2.1 Architecture Diagram:
 
 In increment 2  we have decided to implement Ionic 2 application using angular 2 and hence implemented an ionic 2 app. The architecture diagram of ionic 2 is as follows: 
 ![](https://raw.githubusercontent.com/rajeswari-namana/Get-On-Wheels-Project/master/increment2/GetOnWheels/Documentation/11.jpg)
 
-## 3. Authors and Implementation:
-We have included the screenshots of the pages implemented by each team member in increment 2. 
+## 3. Testing:
 
-### 2.1 Authors:
-The authors of GetOnWheels project are:
+We have performed the following tests: 
+1. Whether the user is able to successfully register his name and password. The registered details are stored in the firebase.
+2. The user should then login in with his correct details and must be redirected to the home page of the application.
+3. Gmail and Facebook Oauth logins must redirect the user successfully to the application’s home page.<br><br>
+![](https://github.com/rajeswari-namana/Get-On-Wheels-Project/blob/master/increment2/GetOnWheels/Documentation/test.JPG)
 
-**1. Rajeswari Devi Namana(ClassID: 29)** - Design of Login Page, Registration Page, implementation of Movies Page which is the introduction page to movies part, Movie Theatres Around Pages - diplays the location of nearby theatres on a map, their names and rating, Movies Around Page - displays currently playing movies and their details. Creation of Zenhub issues, integration and documentation.
-
-**2. Khushbu Kolhe(ClassID: 20)** -  Designing and Implementation of  restaurant part and implemented facebook login. Displayed the list of restaurants in radius of 10km from the current location. On click of every list item the restaurant details will be displayed. Implemented facebook login using cordova plugin. Involved in integration and documentation.
-
-**3. Bhargavi Nadendla(ClassID: 27)** - Designed and implemented Weather page, Weather forecast page. Implemented Google login and Firebase Email/Password login. Involved in integration and documentation.
-
-**4. Sravanthi Gogadi(ClassID: 15)** - Designed and implemented Shopping Module which displays the list of shopping malls along with the google maps with pointers. On clicking each item the user gets the details of the mall like address, mobile number and reviews. The reviews include author name, image and comment made by him. Involved in documentation and final integration.
-
-### 2.2 Implementation:
+## 4. Implementation (Ionic 2 App):
 
 When GetOnWheels app is opened the user sees the following login page. Where existing user can login and new user can sign-up.
+
 #### Login Page:
 
 When GetOnWheels app is opened the user sees the following login page. Where existing user can login and new user can sign-up.
@@ -122,13 +121,7 @@ On clicking view of a particular mall, the user is redirected to a page where th
 The user can also view the reviews of the shopping mall with the reviewer name, rating given and the comment he made regarding the shopping mall.<br><br>
 ![](https://github.com/rajeswari-namana/Get-On-Wheels-Project/blob/master/increment2/GetOnWheels/Documentation/final3.JPG)<br>
 
-## Testing:
 
-We have performed the following tests: 
-1. Whether the user is able to successfully register his name and password. The registered details are stored in the firebase.
-2. The user should then login in with his correct details and must be redirected to the home page of the application.
-3. Gmail and Facebook Oauth logins must redirect the user successfully to the application’s home page.<br><br>
-![](https://github.com/rajeswari-namana/Get-On-Wheels-Project/blob/master/increment2/GetOnWheels/Documentation/test.JPG)
 
 ## Project Management:
 
@@ -146,7 +139,19 @@ We have performed the following tests:
 ![](https://raw.githubusercontent.com/rajeswari-namana/Get-On-Wheels-Project/master/increment2/GetOnWheels/Documentation/9.PNG)
 
 
+## 3. Authors and Implementation:
+We have included the screenshots of the pages implemented by each team member in increment 2. 
 
+### 2.1 Authors:
+The authors of GetOnWheels project are:
+
+**1. Rajeswari Devi Namana(ClassID: 29)** - Design of Login Page, Registration Page, implementation of Movies Page which is the introduction page to movies part, Movie Theatres Around Pages - diplays the location of nearby theatres on a map, their names and rating, Movies Around Page - displays currently playing movies and their details. Creation of Zenhub issues, integration and documentation.
+
+**2. Khushbu Kolhe(ClassID: 20)** -  Designing and Implementation of  restaurant part and implemented facebook login. Displayed the list of restaurants in radius of 10km from the current location. On click of every list item the restaurant details will be displayed. Implemented facebook login using cordova plugin. Involved in integration and documentation.
+
+**3. Bhargavi Nadendla(ClassID: 27)** - Designed and implemented Weather page, Weather forecast page. Implemented Google login and Firebase Email/Password login. Involved in integration and documentation.
+
+**4. Sravanthi Gogadi(ClassID: 15)** - Designed and implemented Shopping Module which displays the list of shopping malls along with the google maps with pointers. On clicking each item the user gets the details of the mall like address, mobile number and reviews. The reviews include author name, image and comment made by him. Involved in documentation and final integration.
 
 
 
