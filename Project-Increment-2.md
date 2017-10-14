@@ -122,6 +122,26 @@ On clicking view of a particular mall, the user is redirected to a page where th
 The user can also view the reviews of the shopping mall with the reviewer name, rating given and the comment he made regarding the shopping mall.<br><br>
 ![](https://github.com/rajeswari-namana/Get-On-Wheels-Project/blob/master/increment2/GetOnWheels/Documentation/final3.JPG)<br>
 
+### Firebase:
+A successful registration leads to the storage of the details of the user in the firebase.
+![](https://github.com/rajeswari-namana/Get-On-Wheels-Project/blob/master/increment2/GetOnWheels/Documentation/firebase.JPG)
+
+### Weather:
+
+#### Weather Page:
+
+A successful login leads to the below page which gives the current weather information of the user’s location. By fetching the user’s geo-location and making a call to “Wunderground” weather api, it displays the current condition of the weather, temperature and some parameters related to the weather that can be seen.
+
+The user can also see the forecast for the whole day by clicking “How is today?”
+
+![](https://github.com/rajeswari-namana/Get-On-Wheels-Project/blob/master/increment2/GetOnWheels/Documentation/weather.JPG)
+
+#### Forecast Page:
+
+The user is redirected to the forecast page upon clicking. It lists out the hourly information of weather forecast information for the next 12 hours.
+
+![](https://github.com/rajeswari-namana/Get-On-Wheels-Project/blob/master/increment2/GetOnWheels/Documentation/weatherforecast.JPG)
+
 
 
 ## 5. Project Management:
