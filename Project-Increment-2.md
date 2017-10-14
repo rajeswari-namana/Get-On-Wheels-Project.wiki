@@ -125,6 +125,9 @@ The user can also view the reviews of the shopping mall with the reviewer name, 
 
 ### Firebase:
 A successful registration leads to the storage of the details of the user in the firebase.
+
+![](https://github.com/rajeswari-namana/Get-On-Wheels-Project/blob/master/increment2/GetOnWheels/Documentation/firebase2.png)
+
 ![](https://github.com/rajeswari-namana/Get-On-Wheels-Project/blob/master/increment2/GetOnWheels/Documentation/firebase.JPG)
 
 ### Weather:
