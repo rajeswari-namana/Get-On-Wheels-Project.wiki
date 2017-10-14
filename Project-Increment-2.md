@@ -14,7 +14,12 @@
 ## 1.	Existing Services/ REST API:
 We used TMDB API for movies, google places api,
 
-## 2. Authors and Implementation:
+## 2.	Architecture Diagram:
+
+In increment 2  we have decided to implement Ionic 2 application using angular 2. The architecture diagram of ionic 2 is as follows: 
+![](https://raw.githubusercontent.com/rajeswari-namana/Get-On-Wheels-Project/master/increment2/GetOnWheels/Documentation/11.jpg)
+
+## 3. Authors and Implementation:
 We have included the screenshots of the pages implemented by each team member in increment 2. 
 
 ### 2.1 Authors:
