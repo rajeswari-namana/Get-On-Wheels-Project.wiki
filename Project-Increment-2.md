@@ -29,7 +29,7 @@ We have included the screenshots of the pages implemented by each team member in
 ### 2.1 Authors:
 The authors of GetOnWheels project are:
 
-**1. Rajeswari Devi Namana(ClassID: 29)** - Design and implementation of Login Page, Registration Page, Movies Page which is the introduction page to movies part, Movie Theatres Around Pages - diplays the location of nearby theatres on a map, their names and rating, Movies Around Page - displays currently playing movies and their details. Creation of Zenhub issues, integration and documentation.
+**1. Rajeswari Devi Namana(ClassID: 29)** - Design of Login Page, Registration Page, implementation of Movies Page which is the introduction page to movies part, Movie Theatres Around Pages - diplays the location of nearby theatres on a map, their names and rating, Movies Around Page - displays currently playing movies and their details. Creation of Zenhub issues, integration and documentation.
 
 **2. Khushbu Kolhe(ClassID: 20)** -  Designing and Implementation of  restaurant part and implemented facebook login. Displayed the list of restaurants in radius of 10km from the current location. On click of every list item the restaurant details will be displayed. Implemented facebook login using cordova plugin. Involved in integration and documentation.
 
