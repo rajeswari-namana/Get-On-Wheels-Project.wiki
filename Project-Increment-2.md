@@ -43,10 +43,12 @@ When GetOnWheels app is opened the user sees the following login page. Where exi
 #### Login Page:
 
 When GetOnWheels app is opened the user sees the following login page. Where existing user can login and new user can sign-up.
+
 ![](https://raw.githubusercontent.com/rajeswari-namana/Get-On-Wheels-Project/e381a0dffdf72ebeec568184ab425d31b6a8e094/increment2/GetOnWheels/Documentation/0.PNG)
 ![](https://raw.githubusercontent.com/rajeswari-namana/Get-On-Wheels-Project/e381a0dffdf72ebeec568184ab425d31b6a8e094/increment2/GetOnWheels/Documentation/1.PNG)
 
 #### Registration Page:
+
 ![](https://raw.githubusercontent.com/rajeswari-namana/Get-On-Wheels-Project/e381a0dffdf72ebeec568184ab425d31b6a8e094/increment2/GetOnWheels/Documentation/2.PNG)
 
 
