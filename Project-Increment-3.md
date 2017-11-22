@@ -71,10 +71,12 @@ Implemented facebook login. Merged integration 2 code with integration 3 code on
 
 ### Filter On Restaurants Page: Image 1
 The filter is for the type of cuisine
+
 ![](https://github.com/rajeswari-namana/Get-On-Wheels-Project/blob/KhushbuKolhe_Increment3Updates/increment1/Documentation/Increment3/FilterOnRestaurant.png)
 
 ### Filter On Restaurants Page: Image 2
 Here I have shown example of filtering cuisine type BBQ. The user gets the list of restaurants with BBQ cuisine.
+
 ![](https://github.com/rajeswari-namana/Get-On-Wheels-Project/blob/KhushbuKolhe_Increment3Updates/increment1/Documentation/Increment3/BBQfILTER.png)
 
 ### Maps on Restaurant info Page
@@ -82,6 +84,7 @@ Here I have shown example of filtering cuisine type BBQ. The user gets the list 
 
 ### Map with route:
 On clicking the map on restaurant info page, user is navigated to maps page where the direction to the maps are shown. 
+
 ![](https://github.com/rajeswari-namana/Get-On-Wheels-Project/blob/KhushbuKolhe_Increment3Updates/increment1/Documentation/Increment3/MapsPage.png)
 
 
