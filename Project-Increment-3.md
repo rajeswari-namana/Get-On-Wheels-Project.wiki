@@ -80,7 +80,13 @@ On clicking the map on restaurant info page, user is navigated to maps page wher
  When the user clicks on the log out button, user is logged out and navigated to login page
 ![](https://raw.githubusercontent.com/rajeswari-namana/Get-On-Wheels-Project/master/Increment3/Documentation/13.jpg)
 
- 
+## Contribution by Sravanthi Gogadi
+### Included the navigation from the user location to the chosen shopping mall using the google maps by fetching the current position of the user and the chosen shopping mall along with the choice of selecting the mode he ants.
+![]()
+### Extended the malls information page by including the gallery using the google places api where the user can zoom out the pictures to look around the selected mall.
+![]()
+### Have created a new page that gives the deals information based on the stores available nearby. This is implemented by using the sqoot api that provides the deals based on the different categories like beauty and health,clothing,electronics etc.
+![]() 
 
 ## 5. Project Management:
 
@@ -91,7 +97,7 @@ On clicking the map on restaurant info page, user is navigated to maps page wher
 1. Bhargavi Nadendla	        -	25%
 
 
-### Authors and their Contributio:
+### Authors and their Contribution:
 
 1. Khushbu Kolhe : Implemented facebook login. Merged integration 2 code with integration 3 code on github. Added reviews in the restaurant info page. Added maps on the restaurant info page. On a click on the map its route to the restaurant is shown. Added the tab Accounts which has a log out button . Implemented the logout functionality.
 
