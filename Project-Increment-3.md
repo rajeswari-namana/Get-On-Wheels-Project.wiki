@@ -85,15 +85,15 @@ On clicking the map on restaurant info page, user is navigated to maps page wher
 ## 5. Project Management:
 
 ### Contribution:
-Khushbu Kolhe	        -	25%
-Namana Rajeswari Devi	-	25%
-Gogadi Sravanthi	-	25%
-Bhargavi Nadendla	-	25%
+1. Khushbu Kolhe	        -	25%
+1. Namana Rajeswari Devi	-	25%
+1. Gogadi Sravanthi	        -	25%
+1. Bhargavi Nadendla	        -	25%
 
 
 ### Authors and their Contributio:
 
-Khushbu Kolhe (20) : Implemented facebook login. Merged integration 2 code with integration 3 code on github. Added reviews in the restaurant info page. Added maps on the restaurant info page. On a click on the map its route to the restaurant is shown. Added the tab Accounts which has a log out button . Implemented the logout functionality.
+1. Khushbu Kolhe : Implemented facebook login. Merged integration 2 code with integration 3 code on github. Added reviews in the restaurant info page. Added maps on the restaurant info page. On a click on the map its route to the restaurant is shown. Added the tab Accounts which has a log out button . Implemented the logout functionality.
 
 
 ## 6. Bibliography:
