@@ -104,17 +104,20 @@ Included an add-on to weather i.e., must see places nearby by fetching all types
 
 ### Google Map Navigation
 Redirected to Google Map navigation by fetching the geolocation and the selected place with all the routing options available to the user. 
-
 ## Contribution by Sravanthi Gogadi
 ### Google Map Navigation
-Included the navigation from the user location to the chosen shopping mall using the google maps by fetching the current position of the user and the chosen shopping mall along with the choice of selecting the mode he wants.<br>
-![]()
+Included the navigation from the user location to the chosen shopping mall using the google maps by fetching the current position of the user and the chosen shopping mall along with the choice of selecting the mode he wants.<br><br>
+![](https://github.com/rajeswari-namana/Get-On-Wheels-Project/blob/master/Increment3/Documentation/map1.jpeg)<br>
+![](https://github.com/rajeswari-namana/Get-On-Wheels-Project/blob/master/Increment3/Documentation/map2.jpeg)<br>
 ### Gallery for shopping malls
-Extended the malls information page by including the gallery using the google places api where the user can zoom out the pictures to look around the selected mall.<br>
-![]()
+Extended the malls information page by including the gallery using the google places api where the user can zoom out the pictures to look around the selected mall.<br><br>
+![](https://github.com/rajeswari-namana/Get-On-Wheels-Project/blob/master/Increment3/Documentation/gallery.jpeg)<br>
+![](https://github.com/rajeswari-namana/Get-On-Wheels-Project/blob/master/Increment3/Documentation/shopping.jpeg)<br>
 ### Deals at the shopping malls nearby
 Have created a new page that gives the deals information based on the stores available nearby. This is implemented by using the sqoot api that provides the deals based on the different categories like beauty and health,clothing,electronics etc.<br>
-![]() 
+![](https://github.com/rajeswari-namana/Get-On-Wheels-Project/blob/master/Increment3/Documentation/deal1.jpeg) 
+![](https://github.com/rajeswari-namana/Get-On-Wheels-Project/blob/master/Increment3/Documentation/deal2.jpeg) 
+![](https://github.com/rajeswari-namana/Get-On-Wheels-Project/blob/master/Increment3/Documentation/deal3.jpeg) 
 
 ## 5. Project Management:
 
