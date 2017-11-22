@@ -35,16 +35,25 @@ We have performed the following tests:
 
 ## 4. Implementation (Ionic 2 App):
 
-### Contribution by Rajeswari Devi Namana:
+## Contribution by Rajeswari Devi Namana:
 
-Extended the movies page by adding a label whether the movie is for Only adults or even children can watch. Only Adult movies are represented by 'A' and all other movies will be represented by 'U'. The genre of the movie is also displayed.
-
-![](https://raw.githubusercontent.com/rajeswari-namana/Get-On-Wheels-Project/master/Increment3/Documentation/6.PNG)
-![](https://raw.githubusercontent.com/rajeswari-namana/Get-On-Wheels-Project/master/Increment3/Documentation/6.PNG)
+### Extended the movies page by adding a label whether the movie is for Only adults or even children can watch. Only Adult movies are represented by 'A' and all other movies will be represented by 'U'. The genre of the movie is also displayed.
 
 ![](https://raw.githubusercontent.com/rajeswari-namana/Get-On-Wheels-Project/master/Increment3/Documentation/6.PNG)
-![](https://raw.githubusercontent.com/rajeswari-namana/Get-On-Wheels-Project/master/Increment3/Documentation/6.PNG)
+![](https://raw.githubusercontent.com/rajeswari-namana/Get-On-Wheels-Project/master/Increment3/Documentation/7.PNG)
 
+### Included trailer of the movies which will be displayed on clicking the link "WATCH TRAILER".
+
+![](https://raw.githubusercontent.com/rajeswari-namana/Get-On-Wheels-Project/master/Increment3/Documentation/1.PNG)
+![](https://raw.githubusercontent.com/rajeswari-namana/Get-On-Wheels-Project/master/Increment3/Documentation/2.PNG)
+![](https://raw.githubusercontent.com/rajeswari-namana/Get-On-Wheels-Project/master/Increment3/Documentation/3.PNG)
+![](https://raw.githubusercontent.com/rajeswari-namana/Get-On-Wheels-Project/master/Increment3/Documentation/4.PNG)
+
+### Movie theatres page is extended by another page which displays the picture, address, contact and reviews of the theatre. 
+
+![](https://raw.githubusercontent.com/rajeswari-namana/Get-On-Wheels-Project/master/Increment3/Documentation/10.PNG)
+![](https://raw.githubusercontent.com/rajeswari-namana/Get-On-Wheels-Project/master/Increment3/Documentation/8.PNG)
+![](https://raw.githubusercontent.com/rajeswari-namana/Get-On-Wheels-Project/master/Increment3/Documentation/9.PNG)
 
 ## 5. Project Management:
 
