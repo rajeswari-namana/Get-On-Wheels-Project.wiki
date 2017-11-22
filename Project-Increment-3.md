@@ -33,6 +33,8 @@ We have performed the following tests:
 2. The user should then login in with his correct details and must be redirected to the home page of the application.
 3. Gmail and Facebook Oauth logins must redirect the user successfully to the application’s home page.<br><br>
 
+![](https://raw.githubusercontent.com/rajeswari-namana/Get-On-Wheels-Project/master/Increment3/Documentation/13.jpg)
+
 ## 4. Implementation (Ionic 2 App):
 
 ## Contribution by Rajeswari Devi Namana:
