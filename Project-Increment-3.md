@@ -17,6 +17,8 @@ We used :
 * TMDB API for movies
 * Google Places API for shopping malls
 * Zomato API for restaurants
+* Four Square API to fetch events
+* Sqoot API to get the nearby deals available
 
 
 
