@@ -150,6 +150,7 @@ Included the navigation from the user location to the chosen shopping mall using
 1. Khushbu Kolhe : Implemented facebook login. Merged integration 2 code with integration 3 code on github. Added reviews in the restaurant info page. Added maps on the restaurant info page. On a click on the map its route to the restaurant is shown. Added the tab Accounts which has a log out button . Implemented the logout functionality.
 1. Sravanthi Gogadi: Included deals page which gets the deals based on the user location using the sqoot api. integrated code on the github regarding shopping. Added google maps navigation to the malls page where the user can navigate using different modes. Added Gallery to view the pictures of the selected shopping mall.
 1. Rajeshwari Namana: Extended features of the movies page by differentiating movies adult movies from other ones Integrated second increment 2 code with this increment. Included the movie trailer in the movies page along with the information like address, contact and reviews.
+1. Bhargavi Nadendla: Implemented an add-on "must see places nearby" to the previous weather information fetch. All the visiting or recreational places are fetched using foursquare API. On clicking the specific place, it shows up with detailed information of that particular place. Included Google map navigation to that place from the user's position.
 
 ## 6. Bibliography:
 1. https://ionicframework.com/docs/
