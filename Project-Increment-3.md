@@ -149,6 +149,7 @@ Have created a new page that gives the deals information based on the stores ava
 ### Authors and their Contribution:
 
 1. Khushbu Kolhe : Implemented facebook login. Merged integration 2 code with integration 3 code on github. Added reviews in the restaurant info page. Added maps on the restaurant info page. On a click on the map its route to the restaurant is shown. Added the tab Accounts which has a log out button . Implemented the logout functionality.
+1. Sravanthi Gogadi: Included deals page which gets the deals based on the user location using the sqoot api. integrated code on the github regarding shopping. Added google maps navigation to the malls page where the user can navigate using different modes. Added Gallery to view the pictures of the selected shopping mall.
 
 
 ## 6. Bibliography:
