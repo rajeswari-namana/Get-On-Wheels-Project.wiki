@@ -102,8 +102,26 @@ On clicking the reviews on restaurant info page, user gets the reviews for the r
 
 Included an add-on to weather i.e., must see places nearby by fetching all types of visiting places like Arts&Entertainment, Museum, National Park, Water Park and many such recreational places by fetching the geolocation of the user. On clicking each place, another page with detailed information of that particular page shows up like photos, description, opening hours etc.,
 
+![](https://github.com/rajeswari-namana/Get-On-Wheels-Project/blob/master/Increment3/Documentation/mustsee0.jpeg)
+
+On clicking the must see places nearby, it ridirects to 
+
+![](https://github.com/rajeswari-namana/Get-On-Wheels-Project/blob/master/Increment3/Documentation/mustsee1.jpeg)
+
+![](https://github.com/rajeswari-namana/Get-On-Wheels-Project/blob/master/Increment3/Documentation/mustsee2.jpeg)
+
+On clicking a place, it redirects to a detailed information
+
+![](https://github.com/rajeswari-namana/Get-On-Wheels-Project/blob/master/Increment3/Documentation/detailedmustsee1.jpeg)
+
 ### Google Map Navigation
 Redirected to Google Map navigation by fetching the geolocation and the selected place with all the routing options available to the user. 
+
+It takes to the map on clicking the navigate button
+
+![](https://github.com/rajeswari-namana/Get-On-Wheels-Project/blob/master/Increment3/Documentation/maps.jpeg)
+
+
 ## Contribution by Sravanthi Gogadi
 ### Google Map Navigation
 Included the navigation from the user location to the chosen shopping mall using the google maps by fetching the current position of the user and the chosen shopping mall along with the choice of selecting the mode he wants.<br><br>
