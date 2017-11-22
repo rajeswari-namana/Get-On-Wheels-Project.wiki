@@ -81,11 +81,11 @@ On clicking the map on restaurant info page, user is navigated to maps page wher
 ![](https://raw.githubusercontent.com/rajeswari-namana/Get-On-Wheels-Project/master/Increment3/Documentation/13.jpg)
 
 ## Contribution by Sravanthi Gogadi
-### Included the navigation from the user location to the chosen shopping mall using the google maps by fetching the current position of the user and the chosen shopping mall along with the choice of selecting the mode he ants.
+Included the navigation from the user location to the chosen shopping mall using the google maps by fetching the current position of the user and the chosen shopping mall along with the choice of selecting the mode he ants.
 ![]()
-### Extended the malls information page by including the gallery using the google places api where the user can zoom out the pictures to look around the selected mall.
+Extended the malls information page by including the gallery using the google places api where the user can zoom out the pictures to look around the selected mall.
 ![]()
-### Have created a new page that gives the deals information based on the stores available nearby. This is implemented by using the sqoot api that provides the deals based on the different categories like beauty and health,clothing,electronics etc.
+Have created a new page that gives the deals information based on the stores available nearby. This is implemented by using the sqoot api that provides the deals based on the different categories like beauty and health,clothing,electronics etc.
 ![]() 
 
 ## 5. Project Management:
