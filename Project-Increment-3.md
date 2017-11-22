@@ -46,4 +46,4 @@ We have performed the following tests:
 
 ## 7. Link to source code:
 
-[GetOnWheels Code](https://github.com/rajeswari-namana/Get-On-Wheels-Project/tree/master/increment3/GetOnWheels)
+[GetOnWheels Code](https://github.com/rajeswari-namana/Get-On-Wheels-Project/tree/master/Increment3)
