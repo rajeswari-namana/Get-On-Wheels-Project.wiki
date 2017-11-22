@@ -35,6 +35,17 @@ We have performed the following tests:
 
 ## 4. Implementation (Ionic 2 App):
 
+### Contribution by Rajeswari Devi Namana:
+
+Extended the movies page by adding a label whether the movie is for Only adults or even children can watch. Only Adult movies are represented by 'A' and all other movies will be represented by 'U'. The genre of the movie is also displayed.
+
+![](https://raw.githubusercontent.com/rajeswari-namana/Get-On-Wheels-Project/master/Increment3/Documentation/6.PNG)
+![](https://raw.githubusercontent.com/rajeswari-namana/Get-On-Wheels-Project/master/Increment3/Documentation/6.PNG)
+
+![](https://raw.githubusercontent.com/rajeswari-namana/Get-On-Wheels-Project/master/Increment3/Documentation/6.PNG)
+![](https://raw.githubusercontent.com/rajeswari-namana/Get-On-Wheels-Project/master/Increment3/Documentation/6.PNG)
+
+
 ## 5. Project Management:
 
 ## 6. Bibliography:
