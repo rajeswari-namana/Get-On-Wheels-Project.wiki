@@ -22,4 +22,26 @@ We used :
 
 ## 2.	Detail Design of features:
 
-Wireframe mockups for the complete application, class diagram, sequence diagram, use case diagram have been completed in the first increment.
+Wireframe mockups for the complete application, class diagram, sequence diagram, use case diagram have been completed in the first increment. The changed architecture diagram has been shown in the second increment report.
+
+## 3. Testing:
+
+We have performed the following tests: 
+1. Whether the user is able to successfully register his name and password. The registered details are stored in the firebase.
+2. The user should then login in with his correct details and must be redirected to the home page of the application.
+3. Gmail and Facebook Oauth logins must redirect the user successfully to the application’s home page.<br><br>
+
+## 4. Implementation (Ionic 2 App):
+
+## 5. Project Management:
+
+## 6. Bibliography:
+1. https://ionicframework.com/docs/
+1. https://www.themoviedb.org/documentation/api
+1. https://openweathermap.org/api
+1. https://developers.google.com/places/
+1. https://opentable.herokuapp.com/
+1. https://developers.facebook.com/docs/
+1. https://developers.zomato.com/documentation
+
+## 7. Link to source code:
