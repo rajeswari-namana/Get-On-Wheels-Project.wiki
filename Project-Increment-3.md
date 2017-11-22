@@ -112,7 +112,7 @@ Included the navigation from the user location to the chosen shopping mall using
 ### Gallery for shopping malls
 Extended the malls information page by including the gallery using the google places api where the user can zoom out the pictures to look around the selected mall.<br><br>
 ![](https://github.com/rajeswari-namana/Get-On-Wheels-Project/blob/master/Increment3/Documentation/gallery.jpeg)<br>
-![](https://github.com/rajeswari-namana/Get-On-Wheels-Project/blob/master/Increment3/Documentation/shopping.jpeg)<br>
+![](https://github.com/rajeswari-namana/Get-On-Wheels-Project/blob/master/Increment3/Documentation/shopping1.jpeg)<br>
 ### Deals at the shopping malls nearby
 Have created a new page that gives the deals information based on the stores available nearby. This is implemented by using the sqoot api that provides the deals based on the different categories like beauty and health,clothing,electronics etc.<br><br>
 ![](https://github.com/rajeswari-namana/Get-On-Wheels-Project/blob/master/Increment3/Documentation/deal1.jpeg) <br>
