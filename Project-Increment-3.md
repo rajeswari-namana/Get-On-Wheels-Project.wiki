@@ -97,6 +97,14 @@ On clicking the reviews on restaurant info page, user gets the reviews for the r
  When the user clicks on the log out button, user is logged out and navigated to login page
 ![](https://github.com/rajeswari-namana/Get-On-Wheels-Project/blob/KhushbuKolhe_Increment3Updates/increment1/Documentation/Increment3/LogOut.png)
 
+## Contribution by Bhargavi Nadendla
+### Added "Must see places nearby"
+
+Included an add-on to weather i.e., must see places nearby by fetching all types of visiting places like Arts&Entertainment, Museum, National Park, Water Park and many such recreational places by fetching the geolocation of the user. On clicking each place, another page with detailed information of that particular page shows up like photos, description, opening hours etc.,
+
+### Google Map Navigation
+Redirected to Google Map navigation by fetching the geolocation and the selected place with all the routing options available to the user. 
+
 ## Contribution by Sravanthi Gogadi
 ### Google Map Navigation
 Included the navigation from the user location to the chosen shopping mall using the google maps by fetching the current position of the user and the chosen shopping mall along with the choice of selecting the mode he wants.<br>
